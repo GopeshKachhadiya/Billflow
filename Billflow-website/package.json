@@ -4,8 +4,8 @@
   "description": "Landing page for GST billing SaaS product targeting small business owners",
   "main": "src/main.jsx",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

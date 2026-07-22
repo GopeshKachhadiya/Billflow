@@ -9,11 +9,7 @@ local.properties
 **/local.properties
 
 # Environment & credentials — NEVER commit these
-.env
-.env.*
 !.env.example
-**/.env
-**/.env.*
 !**/.env.example
 bootstrap.json
 **/bootstrap.json
@@ -50,3 +46,4 @@ Billflow-website/vite.config.mjs.timestamp-*
 ChatGPT Image Jul 5, 2026, 11_16_31 PM.png
 data/
 **/data/
+config.bat
