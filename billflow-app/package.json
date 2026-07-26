@@ -9,8 +9,8 @@
   },
   "main": "src/main.js",
   "scripts": {
-    "dev": "electron .",
-    "build:modern": "electron-builder --config electron-builder.config.js",
+    "dev": "node init && electron .",
+    "build:modern": "node init && electron-builder --config electron-builder.config.js",
     "test:gst": "node src/gst/test-calculator.js",
     "test": "jest"
   },
